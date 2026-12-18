@@ -1,0 +1,656 @@
+{
+  "users": [
+    {
+      "id": "usr-super-admin",
+      "email": "admin@rentacar.com",
+      "name": "Abdullo Rajabzoda",
+      "phone": "+992 502010818",
+      "driverLicense": "EXEC-SUPER-001",
+      "passwordHash": "9fa357467630e9158389721d23e2eb4c:f17de5aec1eb11b9cb9d56d590b93161b7521a7ee55ba2b7cc685d39d618fdcf670909ec975213ed66575f56fdab090779c1afee9ca95575f4bae9f2a291754e",
+      "role": "SUPER_ADMIN",
+      "isActive": true,
+      "createdAt": "2026-01-10T09:00:00.000Z",
+      "updatedAt": "2026-12-17T17:22:09.695Z"
+    },
+    {
+      "id": "usr-admin-ops",
+      "email": "fleet@rentacar.com",
+      "name": "Elena Vance",
+      "phone": "+992 502010818",
+      "driverLicense": "FLEET-ADM-002",
+      "passwordHash": "8da9743462e5e834bb34e9eed448f965:b711483f58156c3e9c8f064c079f81d469ea453fa2138fe674d3fdcb0c77205d55fdb8be662643e8b6fb60591ed54bc2b22514ceb7cacccf75c3fe113afbba48",
+      "role": "ADMIN",
+      "isActive": true,
+      "createdAt": "2026-02-04T11:30:00.000Z",
+      "updatedAt": "2026-12-17T17:22:09.695Z"
+    },
+    {
+      "id": "usr-cust-01",
+      "email": "alex.mercer@example.com",
+      "name": "Alexander Mercer",
+      "phone": "+992 502010818",
+      "driverLicense": "CA-DL-9948210",
+      "passwordHash": "306fe7af26a6fc2e09ce6cf8ec60ed07:fb0151ac114b3389f77ad038bcc0a2aed8ee151c60df06d333a541577d2a83da9f9e7ce8c08d3d9c06950bf791e56f974a7d7c5b3df4eeb780472f0adb868e09",
+      "role": "CUSTOMER",
+      "isActive": true,
+      "createdAt": "2026-03-14T15:20:00.000Z",
+      "updatedAt": "2026-12-17T17:22:09.695Z"
+    },
+    {
+      "id": "usr-cust-02",
+      "email": "sophia.laurent@example.com",
+      "name": "Sophia Laurent",
+      "phone": "+992 502010818",
+      "driverLicense": "CH-ZH-441029",
+      "passwordHash": "7177e1b9e3b78aaec80dda32829413a1:02e521dc502545628a2629e40018d30d2f60a9ac235ea5ff73d028e6002c48956ee83b740b3c1b82caaaad3abffe839f822b6d7225124a45cf4b45d19ae1ff06",
+      "role": "CUSTOMER",
+      "isActive": true,
+      "createdAt": "2026-04-02T10:15:00.000Z",
+      "updatedAt": "2026-12-17T17:22:09.695Z"
+    },
+    {
+      "id": "usr-18d46b0a8ed4",
+      "email": "abdullo4a.tj@gmail.com",
+      "name": "ABDULLO",
+      "phone": "+992 502010818",
+      "driverLicense": "",
+      "passwordHash": "cb2ba033edb8b070e0f59656b321494e:fca80486f54bb26655746c3901d9268bd2edacc7df18e1a0b776e493236f25ac8cddf298f548fb9e7bf0a674b7fcf1fff9dcdec8487d011b380ca63a401ecbdd",
+      "role": "CUSTOMER",
+      "isActive": true,
+      "createdAt": "2026-12-17T17:24:48.376Z",
+      "updatedAt": "2026-12-17T17:24:48.376Z"
+    }
+  ],
+  "categories": [
+    {
+      "id": "cat-supercar",
+      "name": "Supercar",
+      "slug": "supercar",
+      "description": "Track-bred exotic flagship coupes.",
+      "createdAt": "2026-12-17T17:22:09.695Z"
+    },
+    {
+      "id": "cat-gt",
+      "name": "Grand Tourer",
+      "slug": "grand-tourer",
+      "description": "Long-distance V8 and V12 continental tourers.",
+      "createdAt": "2026-12-17T17:22:09.695Z"
+    },
+    {
+      "id": "cat-electric",
+      "name": "Electric GT",
+      "slug": "electric-gt",
+      "description": "Zero-emission high-output performance sedans.",
+      "createdAt": "2026-12-17T17:22:09.695Z"
+    },
+    {
+      "id": "cat-suv",
+      "name": "Performance SUV",
+      "slug": "performance-suv",
+      "description": "Commanding flagship SUVs for alpine and urban travel.",
+      "createdAt": "2026-12-17T17:22:09.695Z"
+    },
+    {
+      "id": "cat-sedan",
+      "name": "Executive Sedan",
+      "slug": "executive-sedan",
+      "description": "Chauffeur-grade luxury saloons.",
+      "createdAt": "2026-12-17T17:22:09.695Z"
+    }
+  ],
+  "cars": [
+    {
+      "id": "car-dbs-770",
+      "name": "Aston Martin DBS 770 Ultimate",
+      "brand": "Aston Martin",
+      "model": "DBS 770 Ultimate",
+      "year": 2026,
+      "pricePerDay": 1450,
+      "categoryId": "cat-supercar",
+      "transmission": "Automatic",
+      "fuelType": "Petrol",
+      "engine": "5.2L Twin-Turbo V12",
+      "horsepower": 759,
+      "topSpeedKmh": 340,
+      "acceleration0to100": "3.2 s",
+      "seats": 2,
+      "color": "Satin Obsidian Black",
+      "description": "A limited-series twin-turbocharged V12 flagship finished in Satin Obsidian Black with exposed carbon fiber aero splitters and ceramic braking hardware.",
+      "isAvailable": true,
+      "isActive": true,
+      "isFeatured": true,
+      "popularityScore": 100,
+      "mainImageUrl": "/src/assets/images/hero_luxury_supercar_1797527623850.jpg",
+      "createdAt": "2026-01-15T10:00:00.000Z",
+      "updatedAt": "2026-12-17T17:22:09.695Z"
+    },
+    {
+      "id": "car-ferrari-roma",
+      "name": "Ferrari Roma Spider Atelier",
+      "brand": "Ferrari",
+      "model": "Roma Atelier",
+      "year": 2026,
+      "pricePerDay": 1650,
+      "categoryId": "cat-gt",
+      "transmission": "Dual-Clutch",
+      "fuelType": "Petrol",
+      "engine": "3.9L Twin-Turbo V8",
+      "horsepower": 612,
+      "topSpeedKmh": 320,
+      "acceleration0to100": "3.4 s",
+      "seats": 4,
+      "color": "Rosso Mugello Metallic",
+      "description": "Timeless Maranello proportions paired with an 8-speed F1 dual-clutch transmission, sculpted Italian bodywork, and hand-stitched full-grain cockpit trim.",
+      "isAvailable": true,
+      "isActive": true,
+      "isFeatured": true,
+      "popularityScore": 96,
+      "mainImageUrl": "/src/assets/images/car_crimson_gt_1797527626645.jpg",
+      "createdAt": "2026-01-22T10:00:00.000Z",
+      "updatedAt": "2026-12-17T17:22:09.695Z"
+    },
+    {
+      "id": "car-vantage-f1",
+      "name": "Aston Martin Vantage V8",
+      "brand": "Aston Martin",
+      "model": "Vantage",
+      "year": 2025,
+      "pricePerDay": 1120,
+      "categoryId": "cat-supercar",
+      "transmission": "Automatic",
+      "fuelType": "Petrol",
+      "engine": "4.0L Twin-Turbo V8",
+      "horsepower": 656,
+      "topSpeedKmh": 325,
+      "acceleration0to100": "3.5 s",
+      "seats": 2,
+      "color": "Liquid Titanium Silver",
+      "description": "Sharp front-mid-engine balance, forged 21-inch multi-spoke wheels, and an unmistakable V8 exhaust note tuned for coastal canyons.",
+      "isAvailable": true,
+      "isActive": true,
+      "isFeatured": true,
+      "popularityScore": 91,
+      "mainImageUrl": "/src/assets/images/car_silver_coupe_1797527623265.jpg",
+      "createdAt": "2026-02-05T10:00:00.000Z",
+      "updatedAt": "2026-12-17T17:22:09.695Z"
+    },
+    {
+      "id": "car-etron-gt-rs",
+      "name": "Audi RS e-tron GT Performance",
+      "brand": "Audi",
+      "model": "RS e-tron GT",
+      "year": 2026,
+      "pricePerDay": 890,
+      "categoryId": "cat-electric",
+      "transmission": "Single-Speed EV",
+      "fuelType": "Electric",
+      "engine": "Dual-Motor Quattro 912 PS",
+      "horsepower": 912,
+      "topSpeedKmh": 250,
+      "acceleration0to100": "2.5 s",
+      "seats": 4,
+      "color": "Satin Pearl & Carbon",
+      "description": "Instant electric torque delivery with active air suspension, 800-volt ultra-fast charging architecture, and whisper-quiet grand touring refinement.",
+      "isAvailable": true,
+      "isActive": true,
+      "isFeatured": false,
+      "popularityScore": 88,
+      "mainImageUrl": "/src/assets/images/car_electric_sedan_1797527627254.jpg",
+      "createdAt": "2026-02-18T10:00:00.000Z",
+      "updatedAt": "2026-12-17T17:22:09.695Z"
+    },
+    {
+      "id": "car-bentayga-speed",
+      "name": "Bentley Bentayga Speed Edition",
+      "brand": "Bentley",
+      "model": "Bentayga Speed",
+      "year": 2025,
+      "pricePerDay": 1290,
+      "categoryId": "cat-suv",
+      "transmission": "Automatic",
+      "fuelType": "Hybrid",
+      "engine": "4.0L V8 Twin-Turbo Hybrid",
+      "horsepower": 641,
+      "topSpeedKmh": 290,
+      "acceleration0to100": "3.9 s",
+      "seats": 5,
+      "color": "Anthracite Graphite",
+      "description": "Bespoke Crewe craftsmanship with all-wheel air-ride composure, acoustic laminated glass, and spacious executive rear accommodation.",
+      "isAvailable": true,
+      "isActive": true,
+      "isFeatured": true,
+      "popularityScore": 89,
+      "mainImageUrl": "/src/assets/images/car_obsidian_suv_1797527627206.jpg",
+      "createdAt": "2026-03-01T10:00:00.000Z",
+      "updatedAt": "2026-12-17T17:22:09.695Z"
+    },
+    {
+      "id": "car-amg-gt-black",
+      "name": "Mercedes-AMG GT 63 S E-Performance",
+      "brand": "Mercedes-AMG",
+      "model": "GT 63 S",
+      "year": 2026,
+      "pricePerDay": 1180,
+      "categoryId": "cat-sedan",
+      "transmission": "Dual-Clutch",
+      "fuelType": "Hybrid",
+      "engine": "4.0L V8 Biturbo + Electric Drive",
+      "horsepower": 805,
+      "topSpeedKmh": 316,
+      "acceleration0to100": "2.8 s",
+      "seats": 4,
+      "color": "Obsidian Anthracite",
+      "description": "Four-door super-coupe precision with rear-axle steering, Formula 1 derived hybrid boost, and executive touring comfort.",
+      "isAvailable": true,
+      "isActive": true,
+      "isFeatured": false,
+      "popularityScore": 85,
+      "mainImageUrl": "/src/assets/images/car_silver_coupe_1797527623265.jpg",
+      "createdAt": "2026-03-10T10:00:00.000Z",
+      "updatedAt": "2026-12-17T17:22:09.695Z"
+    }
+  ],
+  "carImages": [
+    {
+      "id": "img-1",
+      "carId": "car-dbs-770",
+      "url": "/src/assets/images/hero_luxury_supercar_1797527623850.jpg",
+      "type": "EXTERIOR",
+      "caption": "Front three-quarter showroom profile",
+      "sortOrder": 1
+    },
+    {
+      "id": "img-2",
+      "carId": "car-dbs-770",
+      "url": "/src/assets/images/car_silver_coupe_1797527623265.jpg",
+      "type": "EXTERIOR",
+      "caption": "Sculpted aerodynamic flank detail",
+      "sortOrder": 2
+    },
+    {
+      "id": "img-3",
+      "carId": "car-dbs-770",
+      "url": "/src/assets/images/interior_luxury_cockpit_1797527627771.jpg",
+      "type": "INTERIOR",
+      "caption": "Carbon fiber driver cockpit and paddle shifters",
+      "sortOrder": 1
+    },
+    {
+      "id": "img-4",
+      "carId": "car-ferrari-roma",
+      "url": "/src/assets/images/car_crimson_gt_1797527626645.jpg",
+      "type": "EXTERIOR",
+      "caption": "Side profile in Rosso Mugello",
+      "sortOrder": 1
+    },
+    {
+      "id": "img-5",
+      "carId": "car-ferrari-roma",
+      "url": "/src/assets/images/hero_luxury_supercar_1797527623850.jpg",
+      "type": "EXTERIOR",
+      "caption": "Evening gallery stance",
+      "sortOrder": 2
+    },
+    {
+      "id": "img-6",
+      "carId": "car-ferrari-roma",
+      "url": "/src/assets/images/interior_luxury_cockpit_1797527627771.jpg",
+      "type": "INTERIOR",
+      "caption": "Hand-stitched leather cockpit & telemetry cluster",
+      "sortOrder": 1
+    },
+    {
+      "id": "img-7",
+      "carId": "car-vantage-f1",
+      "url": "/src/assets/images/car_silver_coupe_1797527623265.jpg",
+      "type": "EXTERIOR",
+      "caption": "Liquid Titanium Silver studio presentation",
+      "sortOrder": 1
+    },
+    {
+      "id": "img-8",
+      "carId": "car-vantage-f1",
+      "url": "/src/assets/images/interior_luxury_cockpit_1797527627771.jpg",
+      "type": "INTERIOR",
+      "caption": "Alcantara & carbon cockpit instrumentation",
+      "sortOrder": 1
+    },
+    {
+      "id": "img-9",
+      "carId": "car-etron-gt-rs",
+      "url": "/src/assets/images/car_electric_sedan_1797527627254.jpg",
+      "type": "EXTERIOR",
+      "caption": "Pearl white aerodynamic front fascia",
+      "sortOrder": 1
+    },
+    {
+      "id": "img-10",
+      "carId": "car-etron-gt-rs",
+      "url": "/src/assets/images/interior_luxury_cockpit_1797527627771.jpg",
+      "type": "INTERIOR",
+      "caption": "Minimalist digital driver interface",
+      "sortOrder": 1
+    },
+    {
+      "id": "img-11",
+      "carId": "car-bentayga-speed",
+      "url": "/src/assets/images/car_obsidian_suv_1797527627206.jpg",
+      "type": "EXTERIOR",
+      "caption": "Anthracite Graphite architectural pavilion stance",
+      "sortOrder": 1
+    },
+    {
+      "id": "img-12",
+      "carId": "car-bentayga-speed",
+      "url": "/src/assets/images/interior_luxury_cockpit_1797527627771.jpg",
+      "type": "INTERIOR",
+      "caption": "Quilted leather cabin & center console",
+      "sortOrder": 1
+    },
+    {
+      "id": "img-13",
+      "carId": "car-amg-gt-black",
+      "url": "/src/assets/images/car_silver_coupe_1797527623265.jpg",
+      "type": "EXTERIOR",
+      "caption": "Front splitter & forged wheel profile",
+      "sortOrder": 1
+    },
+    {
+      "id": "img-14",
+      "carId": "car-amg-gt-black",
+      "url": "/src/assets/images/interior_luxury_cockpit_1797527627771.jpg",
+      "type": "INTERIOR",
+      "caption": "Performance cockpit & drive selector",
+      "sortOrder": 1
+    }
+  ],
+  "carModels3D": [
+    {
+      "id": "m3d-1",
+      "carId": "car-dbs-770",
+      "exteriorModelUrl": "/uploads/models/aston-dbs-exterior.glb",
+      "interiorModelUrl": "/uploads/models/cockpit-sport-interior.glb",
+      "format": "GLB",
+      "fileSizeBytes": 74872,
+      "uploadedAt": "2026-01-15T10:15:00.000Z"
+    },
+    {
+      "id": "m3d-2",
+      "carId": "car-ferrari-roma",
+      "exteriorModelUrl": "/uploads/models/ferrari-roma-exterior.glb",
+      "interiorModelUrl": "/uploads/models/cockpit-sport-interior.glb",
+      "format": "GLB",
+      "fileSizeBytes": 74868,
+      "uploadedAt": "2026-01-22T10:15:00.000Z"
+    },
+    {
+      "id": "m3d-3",
+      "carId": "car-vantage-f1",
+      "exteriorModelUrl": "/uploads/models/aston-vantage-exterior.glb",
+      "interiorModelUrl": "/uploads/models/cockpit-gt-interior.glb",
+      "format": "GLB",
+      "fileSizeBytes": 74880,
+      "uploadedAt": "2026-02-05T10:15:00.000Z"
+    },
+    {
+      "id": "m3d-4",
+      "carId": "car-etron-gt-rs",
+      "exteriorModelUrl": "/uploads/models/porsche-taycan-exterior.glb",
+      "interiorModelUrl": "/uploads/models/cockpit-gt-interior.glb",
+      "format": "GLB",
+      "fileSizeBytes": 74880,
+      "uploadedAt": "2026-02-18T10:15:00.000Z"
+    }
+  ],
+  "bookings": [
+    {
+      "id": "bkg-e03ea265",
+      "referenceCode": "RNT-2026-8843",
+      "userId": "usr-18d46b0a8ed4",
+      "carId": "car-dbs-770",
+      "pickupDate": "2026-12-20",
+      "returnDate": "2026-12-23",
+      "pickupLocation": "Beverly Hills Flagship Hub",
+      "customerName": "ABDULLO",
+      "customerEmail": "abdullo4a.tj@gmail.com",
+      "customerPhone": "502010818",
+      "addons": {
+        "chauffeur": false,
+        "trackInsurance": true,
+        "conciergeDelivery": false
+      },
+      "totalDays": 3,
+      "baseAmount": 4350,
+      "addonsAmount": 360,
+      "taxAmount": 376.8,
+      "totalPrice": 5086.8,
+      "status": "PENDING",
+      "notes": "",
+      "createdAt": "2026-12-17T17:25:11.534Z",
+      "updatedAt": "2026-12-17T17:25:11.534Z"
+    },
+    {
+      "id": "bkg-1001",
+      "referenceCode": "RNT-2026-8841",
+      "userId": "usr-cust-01",
+      "carId": "car-dbs-770",
+      "pickupDate": "2026-10-10",
+      "returnDate": "2026-10-14",
+      "pickupLocation": "Beverly Hills Flagship Hub",
+      "customerName": "Alexander Mercer",
+      "customerEmail": "alex.mercer@example.com",
+      "customerPhone": "+1 (415) 890-3321",
+      "addons": {
+        "chauffeur": false,
+        "trackInsurance": true,
+        "conciergeDelivery": true
+      },
+      "totalDays": 4,
+      "baseAmount": 5800,
+      "addonsAmount": 650,
+      "taxAmount": 516,
+      "totalPrice": 6966,
+      "status": "COMPLETED",
+      "notes": "Airport tarmac delivery requested.",
+      "createdAt": "2026-10-01T14:00:00.000Z",
+      "updatedAt": "2026-10-14T18:00:00.000Z"
+    },
+    {
+      "id": "bkg-1002",
+      "referenceCode": "RNT-2026-9104",
+      "userId": "usr-cust-02",
+      "carId": "car-ferrari-roma",
+      "pickupDate": "2026-12-24",
+      "returnDate": "2026-12-28",
+      "pickupLocation": "Geneva Private Aviation Terminal",
+      "customerName": "Sophia Laurent",
+      "customerEmail": "sophia.laurent@example.com",
+      "customerPhone": "+41 44 580 12 90",
+      "addons": {
+        "chauffeur": false,
+        "trackInsurance": true,
+        "conciergeDelivery": false
+      },
+      "totalDays": 4,
+      "baseAmount": 6600,
+      "addonsAmount": 480,
+      "taxAmount": 566.4,
+      "totalPrice": 7646.4,
+      "status": "CONFIRMED",
+      "notes": "Winter tires fitted per alpine itinerary.",
+      "createdAt": "2026-12-02T09:15:00.000Z",
+      "updatedAt": "2026-12-02T11:30:00.000Z"
+    },
+    {
+      "id": "bkg-1003",
+      "referenceCode": "RNT-2026-9342",
+      "userId": "usr-cust-01",
+      "carId": "car-bentayga-speed",
+      "pickupDate": "2026-12-29",
+      "returnDate": "2027-01-02",
+      "pickupLocation": "Beverly Hills Flagship Hub",
+      "customerName": "Alexander Mercer",
+      "customerEmail": "alex.mercer@example.com",
+      "customerPhone": "+1 (415) 890-3321",
+      "addons": {
+        "chauffeur": true,
+        "trackInsurance": false,
+        "conciergeDelivery": true
+      },
+      "totalDays": 4,
+      "baseAmount": 5160,
+      "addonsAmount": 1170,
+      "taxAmount": 506.4,
+      "totalPrice": 6836.4,
+      "status": "PENDING",
+      "notes": "Chauffeur standby for New Year gala.",
+      "createdAt": "2026-12-15T16:40:00.000Z",
+      "updatedAt": "2026-12-15T16:40:00.000Z"
+    }
+  ],
+  "payments": [
+    {
+      "id": "pay-6bf80f9f",
+      "bookingId": "bkg-e03ea265",
+      "userId": "usr-18d46b0a8ed4",
+      "amount": 5086.8,
+      "currency": "USD",
+      "method": "CARD",
+      "last4": "4829",
+      "status": "PAID",
+      "transactionRef": "TXN-311534",
+      "createdAt": "2026-12-17T17:25:11.534Z"
+    },
+    {
+      "id": "pay-1001",
+      "bookingId": "bkg-1001",
+      "userId": "usr-cust-01",
+      "amount": 6966,
+      "currency": "USD",
+      "method": "CARD",
+      "last4": "4829",
+      "status": "PAID",
+      "transactionRef": "TXN-994821-US",
+      "createdAt": "2026-10-01T14:01:00.000Z"
+    },
+    {
+      "id": "pay-1002",
+      "bookingId": "bkg-1002",
+      "userId": "usr-cust-02",
+      "amount": 7646.4,
+      "currency": "USD",
+      "method": "CARD",
+      "last4": "9012",
+      "status": "PAID",
+      "transactionRef": "TXN-995310-CH",
+      "createdAt": "2026-12-02T09:16:00.000Z"
+    },
+    {
+      "id": "pay-1003",
+      "bookingId": "bkg-1003",
+      "userId": "usr-cust-01",
+      "amount": 6836.4,
+      "currency": "USD",
+      "method": "CONCIERGE_INVOICE",
+      "last4": "0000",
+      "status": "PENDING",
+      "transactionRef": "INV-996001-US",
+      "createdAt": "2026-12-15T16:40:00.000Z"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "rev-1",
+      "carId": "car-dbs-770",
+      "userId": "usr-cust-01",
+      "authorName": "Alexander Mercer",
+      "authorRole": "Managing Partner, Mercer Capital",
+      "rating": 5,
+      "comment": "Delivered spotless directly to Van Nuys tarmac 20 minutes before wheels-down. The V12 DBS 770 performed flawlessly along Pacific Coast Highway.",
+      "createdAt": "2026-10-16T10:00:00.000Z"
+    },
+    {
+      "id": "rev-2",
+      "carId": "car-ferrari-roma",
+      "userId": "usr-cust-02",
+      "authorName": "Sophia Laurent",
+      "authorRole": "Architectural Director, Studio Laurent",
+      "rating": 5,
+      "comment": "Inspecting the exact vehicle in 3D before booking gave complete confidence, and the physical handover in Geneva took under four minutes.",
+      "createdAt": "2026-11-12T12:30:00.000Z"
+    },
+    {
+      "id": "rev-3",
+      "carId": "car-etron-gt-rs",
+      "userId": "usr-cust-01",
+      "authorName": "Marcus Sterling",
+      "authorRole": "Principal, Sterling Ventures",
+      "rating": 5,
+      "comment": "Effortless silent acceleration and white-glove concierge communication throughout our three-day Napa retreat.",
+      "createdAt": "2026-11-28T16:45:00.000Z"
+    }
+  ],
+  "refreshTokens": [
+    {
+      "id": "rt-df85ad85bad3",
+      "userId": "usr-18d46b0a8ed4",
+      "tokenHash": "4ba4ebc5493cca4c3aed0a2985e7d9551a3b1d3ed5f0194ed08b8f6f06fba296",
+      "expiresAt": "2026-12-24T17:24:48.427Z",
+      "revoked": true,
+      "createdAt": "2026-12-17T17:24:48.376Z"
+    },
+    {
+      "id": "rt-a3f715afff0a",
+      "userId": "usr-super-admin",
+      "tokenHash": "738bf39a7916dd36e7edabf24ccf3e06b54942aba0b5240298770f9b7010d51a",
+      "expiresAt": "2026-12-24T17:30:47.079Z",
+      "revoked": false,
+      "createdAt": "2026-12-17T17:30:47.079Z"
+    },
+    {
+      "id": "rt-b795b8526888",
+      "userId": "usr-super-admin",
+      "tokenHash": "3aad1363e96f91ccb31bdd3327b9672939be08fdbd6c44e28e3c9f781aed268e",
+      "expiresAt": "2026-12-24T17:30:53.890Z",
+      "revoked": false,
+      "createdAt": "2026-12-17T17:30:53.890Z"
+    },
+    {
+      "id": "rt-99751924b24f",
+      "userId": "usr-super-admin",
+      "tokenHash": "718b44154ce438cd311a1a6fd39f6d77462503db75ec11097946adf804348010",
+      "expiresAt": "2026-12-24T17:37:21.801Z",
+      "revoked": false,
+      "createdAt": "2026-12-17T17:37:21.802Z"
+    },
+    {
+      "id": "rt-70113cad798f",
+      "userId": "usr-super-admin",
+      "tokenHash": "f80bb67e9807d2189d282c68269f642d3c46541463aa4d615a6874cb57b214bc",
+      "expiresAt": "2026-12-24T17:39:28.591Z",
+      "revoked": false,
+      "createdAt": "2026-12-17T17:39:28.592Z"
+    },
+    {
+      "id": "rt-4483baf07c9e",
+      "userId": "usr-super-admin",
+      "tokenHash": "cbf5cf38662ed36b15dd7d061ef82d6112565016b8148f85a18bccad6ff7ccf7",
+      "expiresAt": "2026-12-25T11:27:58.926Z",
+      "revoked": false,
+      "createdAt": "2026-12-18T11:27:58.926Z"
+    }
+  ],
+  "contactInquiries": [],
+  "settings": {
+    "siteName": "RENTACAR",
+    "heroHeadline": "FIND YOUR PERFECT DRIVE",
+    "heroSubtitle": "Premium Cars. Exceptional Experiences.",
+    "contactEmail": "",
+    "contactPhone": "502010818",
+    "headquartersAddress": "",
+    "taxRatePercent": 8,
+    "currency": "USD",
+    "maintenanceBanner": "",
+    "updatedAt": "2026-12-18T11:28:12.174Z"
+  }
+}

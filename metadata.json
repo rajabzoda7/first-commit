@@ -1,0 +1,6 @@
+{
+  "name": "RENTACAR",
+  "description": "Luxury and performance car rental platform with real-time booking, 3D vehicle showcase, and full fleet administration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
